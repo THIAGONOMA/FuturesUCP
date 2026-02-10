@@ -26,7 +26,11 @@ Estamos vivendo uma **mudança de paradigma**. Assim como a internet transformou
 
 ### Demo
 
-https://github.com/user-attachments/assets/VIDEO-2026-02-10-08-35-28.mp4
+
+
+https://github.com/user-attachments/assets/1c1d5628-4b42-405b-bcd7-2727110bf784
+
+
 
 > 🎬 [Download Demo Video](docs/VIDEO-2026-02-10-08-35-28.mp4)
 
